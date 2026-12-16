@@ -1,0 +1,7 @@
+{
+  "version": "1.4.0",
+  "releaseDate": "2026-12-15",
+  "releaseNotes": "- Recargos por pago tardío configurables\n- Importar socios desde Excel con plantilla\n- Reporte de pagos del socio para imprimir o enviar por WhatsApp\n- El ticket de mensualidad indica el mes que se paga\n- Campos de inscripción configurables y exportación a Excel en eventos y asociaciones\n- Mensualidades por cobrar y tickets de venta con envío por WhatsApp\n- Corrección de la pantalla de inicio de sesión",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.4.0/GymAdmin_Setup_v1.4.0.exe",
+  "sha256": "053b26ba311f8f2d9812435411c593d945f9c504a6b4b1f217e5e80174813e21"
+}
