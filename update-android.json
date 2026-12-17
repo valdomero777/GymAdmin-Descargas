@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
-  "releaseDate": "2026-12-15",
-  "releaseNotes": "- Recargos por pago tardío configurables\n- Importar socios desde Excel con plantilla\n- Reporte de pagos del socio para imprimir o enviar por WhatsApp\n- El ticket de mensualidad indica el mes que se paga\n- Mejoras de impresión Bluetooth y ajustes del ticket por impresora\n- WhatsApp en todos los tickets",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.1/GymAdmin_Tableta_v1.1.apk",
-  "sha256": "83b9a8999cee0f28ed0c58e71399828d44b31bc15c8b8ecbff9cdcc50c797397"
+  "version": "1.2",
+  "releaseDate": "2026-12-16",
+  "releaseNotes": "- El logo del gimnasio sale en el ticket impreso, en pantalla, al compartir y por WhatsApp\n- Alta de socios: se elige la forma de pago y el ticket de inscripción la indica\n- Alta de socios sin grupo: avisa y permite cobrar solo la inscripción",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.2/GymAdmin_Tableta_v1.2.apk",
+  "sha256": "5967d9702cdb9e578b46329e0892098e768f3cbedc4c769e56b35c8930a9a5ca"
 }
