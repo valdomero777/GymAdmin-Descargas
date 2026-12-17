@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "releaseDate": "2026-12-16",
-  "releaseNotes": "- El logo del gimnasio sale en el ticket impreso, en pantalla, al compartir y por WhatsApp\n- Alta de socios: se elige la forma de pago y el ticket de inscripción la indica\n- Alta de socios sin grupo: avisa y permite cobrar solo la inscripción",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.2/GymAdmin_Tableta_v1.2.apk",
-  "sha256": "5967d9702cdb9e578b46329e0892098e768f3cbedc4c769e56b35c8930a9a5ca"
+  "releaseNotes": "- Eventos y asociaciones: elige qué datos del socio usar al inscribir y se llenan solos (también salen en el Excel)\n- Reembolso de inscripciones a eventos antes del cierre, con comprobante; se descuenta del corte del día (solo administrador)\n- Eliminar eventos (solo administrador)",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.3/GymAdmin_Tableta_v1.3.apk",
+  "sha256": "f6860796b8637d12daeefcfab29969f3e6e84c00e259384b36ebf4330ee529c8"
 }

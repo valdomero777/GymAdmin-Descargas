@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "releaseDate": "2026-12-16",
-  "releaseNotes": "- El logo del gimnasio sale en el ticket impreso y en pantalla, no solo en WhatsApp\n- Alta de socios: se elige la forma de pago y el ticket de inscripción la indica\n- Alta de socios sin grupo: avisa y permite cobrar solo la inscripción\n- El instalador incluye el driver del lector de huellas",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.5.0/GymAdmin_Setup_v1.5.0.exe",
-  "sha256": "1af91b47396d1553f17a05e4ac5b37e76fdb59bf9ec167f12d273ebf23d5fbd2"
+  "releaseNotes": "- Eventos y asociaciones: elige qué datos del socio usar al inscribir y se llenan solos (también salen en el Excel)\n- Reembolso de inscripciones a eventos antes del cierre, con comprobante; se descuenta del corte del día (solo administrador)\n- Eliminar eventos (solo administrador)\n- La ventana de inscripción ya no se sale de la pantalla cuando hay muchos campos",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.6.0/GymAdmin_Setup_v1.6.0.exe",
+  "sha256": "55fa54b321e35e16f52514d77b13d1c73c1551de84194feef58e1e494523dd9c"
 }
