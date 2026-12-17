@@ -1,7 +1,7 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "releaseDate": "2026-12-16",
-  "releaseNotes": "- Eventos y asociaciones: elige qué datos del socio usar al inscribir y se llenan solos (también salen en el Excel)\n- Reembolso de inscripciones a eventos antes del cierre, con comprobante; se descuenta del corte del día (solo administrador)\n- Eliminar eventos (solo administrador)",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.3/GymAdmin_Tableta_v1.3.apk",
-  "sha256": "f6860796b8637d12daeefcfab29969f3e6e84c00e259384b36ebf4330ee529c8"
+  "releaseNotes": "- Al crear un evento o asociación se eligen los datos del socio que se usarán; al inscribir se llenan solos y salen en el Excel\n- Reembolso de inscripciones a eventos antes del cierre, con comprobante; se descuenta del corte del día (solo administrador)\n- Eliminar eventos (solo administrador)",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.4/GymAdmin_Tableta_v1.4.apk",
+  "sha256": "e0c7a10052ad73120880221c3d6c69b040b23a10c5b0e3a2e7e332aa2fef07ef"
 }

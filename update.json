@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "releaseDate": "2026-12-16",
-  "releaseNotes": "- Eventos y asociaciones: elige qué datos del socio usar al inscribir y se llenan solos (también salen en el Excel)\n- Reembolso de inscripciones a eventos antes del cierre, con comprobante; se descuenta del corte del día (solo administrador)\n- Eliminar eventos (solo administrador)\n- La ventana de inscripción ya no se sale de la pantalla cuando hay muchos campos",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.6.0/GymAdmin_Setup_v1.6.0.exe",
-  "sha256": "55fa54b321e35e16f52514d77b13d1c73c1551de84194feef58e1e494523dd9c"
+  "releaseNotes": "- Al crear un evento o asociación se eligen los datos del socio que se usarán; al inscribir se llenan solos y salen en el Excel\n- Reembolso de inscripciones a eventos antes del cierre, con comprobante; se descuenta del corte del día (solo administrador)\n- Eliminar eventos (solo administrador)\n- La ventana de inscripción ya no se sale de la pantalla cuando hay muchos campos",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.6.1/GymAdmin_Setup_v1.6.1.exe",
+  "sha256": "ae5c20ae9a7f96f138c5c0d261fd9df2916f343e7df0306a00ca9726e0733605"
 }
