@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "releaseDate": "2026-12-21",
-  "releaseNotes": "- IMPORTANTE: en esta actualización no verá ninguna ventana de avance. No abra GymAdmin; espere unos minutos y se abrirá solo\n- Las siguientes actualizaciones mostrarán su avance\n- Si se abre GymAdmin mientras se está actualizando, avisa que hay que esperar, para que la instalación no falle\n- Si GymAdmin está abierto al instalar, el instalador pide cerrarlo",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.8.1/GymAdmin_Setup_v1.8.1.exe",
-  "sha256": "98d1ea84827e64844629dd768d3314830e84d53cf38f22b687e00269243fdbfa"
+  "releaseNotes": "- Restaurar un backup ya no falla con \"el archivo está siendo usado por otro proceso\"\n- Haga un respaldo antes de actualizar\n- Si actualiza desde la 1.8.0: no verá ninguna ventana de avance. No abra GymAdmin; espere unos minutos y se abrirá solo\n- Si se abre GymAdmin mientras se está actualizando, avisa que hay que esperar\n- Si GymAdmin está abierto al instalar, el instalador pide cerrarlo",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.8.2/GymAdmin_Setup_v1.8.2.exe",
+  "sha256": "e68b22e170542dbc07f8b5171b4db40e076ed2d64971e51c9e1e42589ba80442"
 }
