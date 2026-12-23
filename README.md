@@ -4,7 +4,7 @@ Instaladores de GymAdmin, sistema de administración para gimnasios.
 
 | Versión | Descarga |
 |---|---|
-| Windows 1.9.1 | [GymAdmin_Setup_v1.9.1.exe](https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.9.1/GymAdmin_Setup_v1.9.1.exe) |
+| Windows 1.9.2 | [GymAdmin_Setup_v1.9.2.exe](https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.9.2/GymAdmin_Setup_v1.9.2.exe) |
 | Tableta Android 1.5 | [GymAdmin_Tableta_v1.5.apk](https://github.com/valdomero777/GymAdmin-Descargas/releases/download/tableta-v1.5/GymAdmin_Tableta_v1.5.apk) |
 
 Antes de actualizar, genera un respaldo en Configuración → Respaldos. Instala siempre encima de la versión anterior, **sin desinstalarla**.
