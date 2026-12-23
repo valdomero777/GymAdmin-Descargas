@@ -1,7 +1,7 @@
 {
-  "version": "1.8.2",
-  "releaseDate": "2026-12-21",
-  "releaseNotes": "- Restaurar un backup ya no falla con \"el archivo está siendo usado por otro proceso\"\n- Haga un respaldo antes de actualizar\n- Si actualiza desde la 1.8.0: no verá ninguna ventana de avance. No abra GymAdmin; espere unos minutos y se abrirá solo\n- Si se abre GymAdmin mientras se está actualizando, avisa que hay que esperar\n- Si GymAdmin está abierto al instalar, el instalador pide cerrarlo",
-  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.8.2/GymAdmin_Setup_v1.8.2.exe",
-  "sha256": "e68b22e170542dbc07f8b5171b4db40e076ed2d64971e51c9e1e42589ba80442"
+  "version": "1.9.0",
+  "releaseDate": "2026-12-23",
+  "releaseNotes": "- Haga un respaldo antes de actualizar\n- Nuevo: cobre varios grupos o varios socios (hermanos, pareja) en un solo pago, con un solo ticket\n- Nuevo: Personal y Checador, para registrar la entrada y salida de entrenadores y empleados con huella o PIN\n- Nuevo: en Punto de Venta cancele ventas, devuelva o cambie productos y corrija la forma de pago, con autorización del administrador\n- Nuevo: reportes de asistencias por grupo y por socio\n- Nuevo: reportes de productos vendidos, utilidad y devoluciones, con Excel para el contador\n- Nuevo: botón Ayuda (o tecla F1) con el manual, búsqueda y preguntas frecuentes\n- Busque a un socio por nombre y apellidos juntos\n- El administrador puede reiniciar la contraseña de otro usuario\n- Cambio: solo el administrador puede crear grupos y cambiar precios; los cajeros ya no\n- Cambio: si el cajero da más del 10 % de descuento, se pide la autorización de un administrador (se ajusta en Configuración)\n- El corte del día desglosa cada cobro: todas las mensualidades y todos los productos, con su importe\n- Fechas en español y botones que aparecían sin icono, corregidos",
+  "downloadUrl": "https://github.com/valdomero777/GymAdmin-Descargas/releases/download/v1.9.0/GymAdmin_Setup_v1.9.0.exe",
+  "sha256": "f432f3c5c31dbc5d6258ac6a9bf79ea538153fb442417fb48cf1e5efef2f92ed"
 }
